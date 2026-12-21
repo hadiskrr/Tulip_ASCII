@@ -9,11 +9,11 @@ Aperçu :
 ## Lancer
  
 ```
-python tulip_3d.py
+python tulip_ASCI.py
 ```
  
 Python 3 suffit, rien à installer.
  
 ## Fichier
  
-- `tulip_3d.py` : tout le code
+- `tulip_ASCI.py` : tout le code
